@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teste rápido: seus olhos estão cansados de tela? | Visão Renovada</title>
+<meta name="description" content="Teste grátis de 6 perguntas, cerca de 1 minuto: descubra seu nível de cansaço visual de tela e o que fazer hoje.">
+<meta property="og:title" content="Teste rápido: seus olhos estão cansados de tela?">
+<meta property="og:description" content="6 perguntas, cerca de 1 minuto. Grátis e sem cadastro.">
+<meta property="og:image" content="https://www.visaorenovada.com.br/assets/og-capa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.visaorenovada.com.br/teste/">
+<link rel="canonical" href="https://www.visaorenovada.com.br/teste/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/base.css">
+<!-- Microsoft Clarity -->
+<script>
+(function(c,l,a,r,i,t,y){
+c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+})(window, document, "clarity", "script", "zazj3dclhc");
+</script>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1433537212179263');
+fbq('track', 'PageView');
+// InitiateCheckout no clique de qualquer botão que leva ao checkout da Kiwify
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href*="pay.kiwify.com.br"]');
+  if (!a) return;
+  var receitas = a.href.indexOf('yYT9nAV') > -1;
+  fbq('track', 'InitiateCheckout', {
+    content_name: receitas ? 'Cozinha Visão Renovada' : 'Livro Visão Renovada',
+    value: receitas ? 27 : 37, currency: 'BRL'
+  });
+});
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1433537212179263&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<style>
+.tr-wrap{max-width:640px;margin:0 auto;padding:22px 18px 60px}
+.tr .quiz{margin:8px 0 0;padding:26px}
+.tr h1{font-size:1.75rem;line-height:1.2;margin:4px 0 10px}
+.tr .q h3{font-size:1.15rem}
+.tr .opt{width:100%}
+.tr .res h2{font-size:1.5rem;margin:0 0 8px}
+.tr .tips{display:grid;gap:10px;margin:16px 0 22px}
+.tr .offer-box{background:var(--paper);border:2px solid var(--accent);border-radius:20px;padding:22px;margin-top:8px}
+.tr .offer-box ul{margin:10px 0 14px;padding-left:1.2em}
+.tr .offer-box .row{display:flex;gap:16px;align-items:center}
+.tr .offer-box img{width:96px;height:auto;border-radius:6px;box-shadow:0 6px 16px rgba(0,0,0,.18)}
+.tr .alert{border-left:4px solid var(--warn);background:#fbece8;padding:14px 16px;border-radius:0 12px 12px 0;margin:0 0 18px}
+.tr .small{font-size:.88rem;color:var(--muted)}
+.tr .btn{width:100%;text-align:center}
+[hidden]{display:none!important}
+</style>
+</head>
+<body class="tr">
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="/" aria-label="Visão Renovada, início">
+      <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 16c4-7 9-10 14-10s10 3 14 10c-4 7-9 10-14 10S6 23 2 16z" fill="none" stroke="#0f5c5a" stroke-width="2.4"/><circle cx="16" cy="16" r="5" fill="#e8a33d"/></svg>
+      Visão Renovada
+    </a>
+  </div>
+</header>
+<main class="tr-wrap">
+  <div id="intro">
+    <span class="eyebrow">Teste grátis · 6 perguntas · cerca de 1 minuto</span>
+    <h1>Seus olhos estão cansados de tela?</h1>
+    <p class="lead" style="font-size:1.02rem">Responda 6 perguntas rápidas e veja seu nível de cansaço visual e o que fazer ainda hoje. Sem cadastro, nada é enviado.</p>
+  </div>
+
+  <div class="quiz" id="quiz">
+    <div class="quiz-top"><span id="qn">Pergunta 1 de 6</span><button class="linkbtn" id="voltar" type="button" hidden>Voltar</button></div>
+    <div class="bar"><i id="bar"></i></div>
+    <div class="q"><h3 id="qt"></h3><div class="opts" id="qo"></div></div>
+  </div>
+
+  <div class="res" id="res" hidden>
+    <div id="alerta" class="alert" hidden><b>Procure um oftalmologista o quanto antes.</b> Perda súbita de visão, dor forte no olho, flashes de luz ou uma "cortina" na visão precisam de avaliação médica, e não de exercícios. Os cuidados abaixo não substituem essa consulta.</div>
+    <span class="result-level" id="nivel"></span>
+    <h2 id="rt"></h2>
+    <div class="gauge"><span class="small">Leve</span><div class="track"><span class="dot" id="dot" style="left:0"></span></div><span class="small">Alto</span></div>
+    <p id="rd"></p>
+    <h3 style="font-size:1.1rem;margin:18px 0 0">Para fazer ainda hoje</h3>
+    <div class="tips" id="dicas"></div>
+
+    <div class="offer-box" id="oferta">
+      <div class="row">
+        <img src="/assets/capa-livro.jpg" alt="Capa do livro Visão Renovada" width="96" height="144">
+        <div>
+          <b style="font-size:1.1rem" id="ot">Quer um passo a passo para os próximos 7 dias?</b>
+          <p class="small" style="margin:4px 0 0">O livro <b>Visão Renovada</b> organiza tudo isso num plano simples, com os exercícios guiados no app.</p>
+        </div>
+      </div>
+      <ul>
+        <li>Livro em PDF com 7 capítulos</li>
+        <li>App com os 8 exercícios guiados e lembretes de pausa 20-20-20</li>
+        <li>3 bônus: plano de 7 dias, autoavaliação completa e receitas</li>
+      </ul>
+      <p style="margin:0 0 12px"><b style="font-size:1.6rem">R$ 37</b> <span class="small">pagamento único, sem mensalidade</span></p>
+      <a class="btn btn-primary" href="https://pay.kiwify.com.br/FjvsV5c" rel="noopener" data-checkout>Quero o plano por R$ 37</a>
+      <div class="guarantee"><div class="seal">7<br>dias</div><p style="margin:0">Garantia de 7 dias: se não gostar, peça o reembolso. Pagamento seguro pela Kiwify, com Pix, cartão ou boleto.</p></div>
+    </div>
+
+    <p class="small" style="margin-top:22px">Quer ir mais fundo? Faça a <a href="https://app.visaorenovada.com.br/avaliacao/">autoavaliação completa</a> (16 perguntas e testes visuais, cerca de 8 minutos). Ou <a href="/">conheça o livro</a>.</p>
+    <p><button class="linkbtn" id="refazer" type="button">Refazer o teste</button></p>
+  </div>
+
+  <p class="disclaimer small" style="margin-top:28px"><b>Aviso:</b> este teste é educativo e não faz diagnóstico. O conteúdo não substitui consulta com oftalmologista. Vendido por WebMedula · CNPJ 39.505.168/0001-94 · <a href="/privacidade/">Privacidade</a> · <a href="/termos/">Termos</a></p>
+</main>
+<script src="/assets/teste.js"></script>
+</body>
+</html>
